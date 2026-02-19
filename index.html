@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Left Section -->
+  <div class="left">
+    <img src="https://storyset.com/illustration/login/cuate" alt="illustration">
+  </div>
+
+  <!-- Right Section -->
+  <div class="right">
+    <div class="login-box">
+      <h2>Hello!</h2>
+      <p>Sign in to get started</p>
+
+      <div class="input-box">
+        <span>📧</span>
+        <input type="text" id="username" placeholder="Email Address">
+      </div>
+
+      <div class="input-box">
+        <span>🔒</span>
+        <input type="password" id="password" placeholder="Password">
+      </div>
+
+      <button onclick="login()">Login</button>
+
+      <a href="#">Forgot Password</a>
+      <p id="error"></p>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
